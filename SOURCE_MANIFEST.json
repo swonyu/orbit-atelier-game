@@ -1,6 +1,6 @@
 {
-  "checkpoint": "2026-12-17T09:35:17.788028+00:00",
-  "previous_checkpoint": "2026-12-17T09:34:48.926294+00:00",
+  "checkpoint": "2026-12-17T13:26:33.760908+00:00",
+  "previous_checkpoint": "2026-12-17T09:35:17.788028+00:00",
   "scope": "SHA-256 for each tracked file except this manifest.",
   "files": {
     ".gitignore": "8340a5786f86ff1e9a9606200ee44f5f9294a66ebf8f902fd9568957cad9662a",
@@ -41,7 +41,6 @@
     "Android/tools/qa_process.py": "a39d8823ec5fcc6da2197948c75e0b0c2d6ba3c82c6e9d24f150418efca8510c",
     "Android/tools/test_candidate_manifest.py": "1306ea3c0249317221333a9d328acc05243fcbc4233bd1870aa2bbdf33ef9fba",
     "Android/tools/test_packaging_admission.py": "5f7c1245ccd3716490cea713f7c2c04ad198085848752c3fd23dea5c38b92333",
-    "AppTests/AtelierModelTests 2.swift": "ec19973575389628f08aa28b55fb90a1383b078ba183315d0e930f3a5f9917e1",
     "AppTests/AtelierModelTests.swift": "1c7ec7c3d1ef9f3bad683d2dab57a6db47c3b856958a7bbeb5fbd5d95466b6d7",
     "AppTests/AtelierRewardedCosmeticsTests.swift": "06d7a55455222d89d1b291ad5ab6172ad0fb3e3c4073acf82a86c3185d4c86b7",
     "AppTests/AtelierRewardedGameplayTests.swift": "f2e7654b9f7d502e4eeff6432444ec6c03b79eff77dff266561be3a3d641ae62",
@@ -69,7 +68,6 @@
     "Tests/OrbitCoreTests/SessionStorageTests.swift": "14d3e7eee58cb921a38f544a4290f428c3d0b0ac0c9a8971e6387f470e236055",
     "UITests/OrbitAtelierLayoutTests.swift": "160b6e49e73189249ddbb0893728ddbcf2d1bd9c32d78ca8e8a9d0b2becf8cd3",
     "UITests/OrbitAtelierRewardedUITests.swift": "19bf37392fcbdd5d334c5a640f17eceb29f71e3e6be3345440ba4d4b9641e42f",
-    "UITests/OrbitAtelierUITests 2.swift": "e65d739289ac1f99228b378405f869b39f544dcc9577eca161a9c66c195dfb15",
     "UITests/OrbitAtelierUITests.swift": "b35360c4a1b15edb37b75b0943a645eafbba8b0b8232b337db689fbf740569be",
     "project.yml": "b47a857161c362dd9529d83fa97c9c2224f6aaa1884fb0ca4bd33be6ae6edcdc",
     "tools/benchmark_core.sh": "c82ca01a7c824784733efc1c7a9fb30eeed490810245052278821f07e3696086",

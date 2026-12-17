@@ -164,7 +164,8 @@ struct AtelierOnboarding: View {
                             : AnyLayout(HStackLayout(alignment: .firstTextBaseline, spacing: 12))
                         headingLayout {
                             Text("ORBIT ATELIER")
-                                .font(.system(.caption, design: .monospaced)).tracking(3)
+                                .font(.system(.footnote, design: .monospaced, weight: .semibold))
+                                .kerning(2)
                                 .foregroundStyle(Color.atelierMint)
                                 .fixedSize(horizontal: false, vertical: true).layoutPriority(1)
                             if !typeSize.isAccessibilitySize { Spacer(minLength: 8) }

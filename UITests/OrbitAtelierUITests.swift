@@ -1,9 +1,11 @@
 import XCTest
 
+@MainActor
 final class OrbitAtelierUITests: XCTestCase {
     let app = XCUIApplication()
 
-    override func setUpWithError() throws {
+    @MainActor
+    override func setUp() async throws {
         continueAfterFailure = false
         app.launchArguments = ["-ui-reset"]
         app.launch()
@@ -217,7 +219,7 @@ final class OrbitAtelierUITests: XCTestCase {
         XCUIDevice.shared.press(.home)
         app.activate()
         XCTAssertTrue(app.buttons["resume"].waitForExistence(timeout: 5))
-        XCTAssertEqual(app.staticTexts["flightStatus"].label, "Flight saved. Continue when you’re ready.")
+        XCTAssertEqual(app.staticTexts["flightStatus"].label, "Flight paused. Continue when you’re ready.")
         capture("automatically-paused-flight")
         app.terminate()
         app.launch()

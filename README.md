@@ -10,6 +10,8 @@ Drag away from the direction of travel, check the dotted trajectory and release.
 
 Open [OrbitAtelier.xcodeproj](OrbitAtelier.xcodeproj) in Xcode and run the **OrbitAtelier** scheme on an iPhone simulator. No network service or API key is needed.
 
-Run `swift test` on macOS to check [the simulation](Core/OrbitCore.swift), local saves and cosmetic rewards. The Android client and the original comparison fixtures live in [Android](Android). With JDK 17 installed, run `python3 Android/tools/build_android.py core-tests`. For a custom JDK, set the JDK home using the option shown in the script's help.
+Run `swift test` on macOS to check [the simulation](Core/OrbitCore.swift), local saves and cosmetic rewards. The Android client and the original comparison fixtures live in [Android](Android).
+
+For the Android logic on a Mac, set `JAVA_HOME` to a JDK that supports Java 8 as a release target, such as JDK 17. Run `python3 Android/tools/build_android.py core-tests` from the repository root. The JDK option in the script's help takes precedence over `JAVA_HOME`. The checks defer while another compiler is active. Keep the generated logs in `Android/Evidence/AndroidQA/` local because they include paths from your machine.
 
 This repository contains development source. Desktop tests do not measure device frame rates, touch interaction or accessibility.

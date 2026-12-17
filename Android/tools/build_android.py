@@ -31,12 +31,17 @@ CORE_NAMES = ("OrbitCore.java", "Stages.java", "GameModel.java", "SaveCodec.java
 def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("core-tests", "unsigned-apk"))
-    parser.add_argument("--jdk-home", type=Path, default=Path("/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home"))
+    parser.add_argument("--jdk-home", type=Path, help="Path to a JDK. Host checks also accept JAVA_HOME.")
     parser.add_argument("--sdk-root", type=Path, default=Path("/opt/homebrew/share/android-commandlinetools"))
     parser.add_argument("--slot-receipt", "--slot-ack", dest="slot_receipt", type=Path,
                         help="Required JSON file recording a real current coordinator acknowledgment; a note or template is insufficient.")
     parser.add_argument("--debug-candidate", action="store_true", help="Generate a separately identified, debuggable unsigned TEST candidate.")
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.jdk_home is None:
+        home = os.environ.get("JAVA_HOME") if args.mode == "core-tests" else None
+        args.jdk_home = Path(home or "/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home")
+    args.jdk_home = args.jdk_home.resolve()
+    return args
 
 
 def main():
@@ -145,7 +150,8 @@ def main():
         if args.mode == "core-tests":
             core = [ROOT / "src" / JAVA_PACKAGE / name for name in CORE_NAMES]
             tests = [ROOT / "tests" / JAVA_PACKAGE / name for name in ("CoreTests.java", "CandidateTests.java")]
-            run("core-compile", [javac, "--release", "8", "-Xlint:all", "-Werror", "-d", classes, *core, *tests], 15)
+            # Newer JDKs warn about the Java 8 target. Keep source warnings fatal.
+            run("core-compile", [javac, "--release", "8", "-Xlint:all,-options", "-Werror", "-d", classes, *core, *tests], 15)
             result = run("core-tests", [java, "-cp", classes, "com.salehalayed.orbitatelier.CoreTests"], 10)
             final = [line for line in result.splitlines() if line.startswith("RESULT ")]
             if len(final) != 1:

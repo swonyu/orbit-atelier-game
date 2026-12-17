@@ -1,0 +1,16 @@
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+.build-rules/
+.rules-cache/
+.rules-module-cache/
+
+.build-rules-continuation/
+.rules-cache-continuation/
+.rules-module-cache-continuation/
+
+.build-rules-verification/
+.rules-cache-verification/
+.rules-module-cache-verification/

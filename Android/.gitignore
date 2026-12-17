@@ -1,0 +1,8 @@
+Evidence/AndroidQA/*/classes/
+Evidence/AndroidQA/*/generated/
+Evidence/AndroidQA/*/dex/
+Evidence/AndroidQA/*/*.jar
+Evidence/AndroidQA/*/*.zip
+Evidence/AndroidQA/*/*.ap_
+Evidence/AndroidQA/*/*.apk
+tools/__pycache__/

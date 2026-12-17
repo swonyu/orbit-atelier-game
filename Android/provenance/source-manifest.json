@@ -1,0 +1,32 @@
+{
+  "source_root": ".",
+  "snapshot_recorded_utc": "2026-11-15T09:54:58.438460+00:00",
+  "note": "Read-only source snapshots; identities are SHA-256, not native Build 4 acceptance.",
+  "files": [
+    {
+      "path": "Core/OrbitCore.swift",
+      "sha256": "d67e01fd429865e17a94c192932bffc4fe30bbf328a433bbf3885d55bcbbc83e"
+    },
+    {
+      "path": "Tests/OrbitCoreTests/OrbitCoreTests.swift",
+      "sha256": "db2601ecce4f6af918b26c14a23ac4f1f18a57155951782ca4fb2bbde32e6054"
+    },
+    {
+      "path": "Sources/AtelierModel.swift",
+      "sha256": "72546f722a58fa55bbae610495e99e3d17b72e6ee131a4e498757c3606bf26f9"
+    },
+    {
+      "path": "Sources/AtelierBoard.swift",
+      "sha256": "c2df1491a73d890021e7e64401c6f6e11b045ae786257d791ec2abcd494c6e9e"
+    },
+    {
+      "path": "AppTests/AtelierModelTests.swift",
+      "sha256": "14e16564d0dd7068a9b271ba7e986b5c0c6977cbe7804223f2ff317a52aa574a"
+    }
+  ],
+  "qa_process_helper": {
+    "source_relative_path": "tools/qa_process.py",
+    "sha256": "a39d8823ec5fcc6da2197948c75e0b0c2d6ba3c82c6e9d24f150418efca8510c",
+    "note": "Unmodified copy of existing isolated-process/exact-owner cleanup helper."
+  }
+}

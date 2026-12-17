@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="flight_field" />
+    <item type="id" name="stage_title" />
+    <item type="id" name="angle_slider" />
+    <item type="id" name="power_slider" />
+    <item type="id" name="route_guide" />
+    <item type="id" name="launch" />
+    <item type="id" name="pause" />
+    <item type="id" name="resume" />
+    <item type="id" name="retry" />
+    <item type="id" name="next_stage" />
+    <item type="id" name="atlas" />
+    <item type="id" name="settings" />
+    <item type="id" name="save_notice" />
+    <item type="id" name="preview_summary" />
+    <item type="id" name="onboarding_begin" />
+    <item type="id" name="reward_permission" />
+    <item type="id" name="reward_status" />
+    <item type="id" name="reward_offer" />
+    <item type="id" name="reward_palette" />
+    <item type="id" name="reward_complete" />
+    <item type="id" name="reward_close" />
+    <item type="id" name="reward_preview_status" />
+</resources>

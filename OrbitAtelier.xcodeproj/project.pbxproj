@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09868D6F300AE82AE1935E59 /* SessionStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3CB6A6E40067CFEB4AAD9CE /* SessionStorage.swift */; };
+		0A4FD6443EF8DFCD8E0DAA9A /* AtelierRewardedGameplayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5622601F83BCCD6AB51D3D00 /* AtelierRewardedGameplayTests.swift */; };
+		1B0C8C784DB5C6A5203FEC59 /* OrbitAtelierRewardedUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7634CCBB8B6FF52E9C5DB813 /* OrbitAtelierRewardedUITests.swift */; };
+		31B88D3FA8F338E4D6C8DB11 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 68E9AE987CBCEA628A9E3F40 /* PrivacyInfo.xcprivacy */; };
+		38890C817A24F70D57905BC5 /* AtelierRewardedCosmetics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7088D79AA6A864497CEE2060 /* AtelierRewardedCosmetics.swift */; };
+		45AB29D8C7FFD3E2A686F6F5 /* OrbitAtelierLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6E720E4752489072DC4A82C /* OrbitAtelierLayoutTests.swift */; };
+		4C9FD8D26205D684F39E959C /* AtelierSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041780331CD01971417B7AD6 /* AtelierSheets.swift */; };
+		5A27163B6A3B4029539CDCCE /* AtelierView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8951C03C1E9A217EC768F1B /* AtelierView.swift */; };
+		79C2FA5C6A2380F8530A8CC8 /* OrbitCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB05BF9CFF0D5C80A0A5137D /* OrbitCore.swift */; };
+		7A92BF3ED3BB33172551CA7B /* OrbitAtelierApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C579238000D74218B2A0333 /* OrbitAtelierApp.swift */; };
+		7E35CCFB03359AE60ED51B9C /* RewardedCosmetics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 307EBA5480CCC08D7785C8C5 /* RewardedCosmetics.swift */; };
+		9DD5B9D6BFE5296689F95208 /* AtelierModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55CC411B13F27804819C3FDD /* AtelierModel.swift */; };
+		A26BCEE35BC2DFE5CA6D49B7 /* AtelierBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD6751A2819A1375DB95B432 /* AtelierBoard.swift */; };
+		BCC63ACACD0001D590C1015F /* OrbitAtelierUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94694381E533A3A0AC05FA3 /* OrbitAtelierUITests.swift */; };
+		BF7E780948419B887AD99B13 /* AtelierRewardedCosmeticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 671F08D30109652A7F5DD2EA /* AtelierRewardedCosmeticsTests.swift */; };
+		D6C0150E7429F2757A4652F4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5204E65A6CB8FE9D5FD3EAF6 /* Assets.xcassets */; };
+		E7EE0221DA1C6EF5D9421C75 /* AtelierModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 838929E0169EBB8EC5E23768 /* AtelierModelTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2ED92BF812386F4EF5E533AC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CE1822621E3DBE64B4C8EB5D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 05E9E53694AAB95AB3E43D97;
+			remoteInfo = OrbitAtelier;
+		};
+		BE53ACE0B41075A658C107D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CE1822621E3DBE64B4C8EB5D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 05E9E53694AAB95AB3E43D97;
+			remoteInfo = OrbitAtelier;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		041780331CD01971417B7AD6 /* AtelierSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierSheets.swift; sourceTree = "<group>"; };
+		094AD0E24AF7D0E145D1C627 /* OrbitAtelierTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OrbitAtelierTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C579238000D74218B2A0333 /* OrbitAtelierApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitAtelierApp.swift; sourceTree = "<group>"; };
+		307EBA5480CCC08D7785C8C5 /* RewardedCosmetics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardedCosmetics.swift; sourceTree = "<group>"; };
+		5204E65A6CB8FE9D5FD3EAF6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		55CC411B13F27804819C3FDD /* AtelierModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierModel.swift; sourceTree = "<group>"; };
+		5622601F83BCCD6AB51D3D00 /* AtelierRewardedGameplayTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierRewardedGameplayTests.swift; sourceTree = "<group>"; };
+		671F08D30109652A7F5DD2EA /* AtelierRewardedCosmeticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierRewardedCosmeticsTests.swift; sourceTree = "<group>"; };
+		68E9AE987CBCEA628A9E3F40 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7088D79AA6A864497CEE2060 /* AtelierRewardedCosmetics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierRewardedCosmetics.swift; sourceTree = "<group>"; };
+		7634CCBB8B6FF52E9C5DB813 /* OrbitAtelierRewardedUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitAtelierRewardedUITests.swift; sourceTree = "<group>"; };
+		838929E0169EBB8EC5E23768 /* AtelierModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierModelTests.swift; sourceTree = "<group>"; };
+		9A0EF91CC87661BE9ADDFC81 /* OrbitAtelier.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OrbitAtelier.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A079859454B105B59BD0F76C /* OrbitAtelierUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OrbitAtelierUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3CB6A6E40067CFEB4AAD9CE /* SessionStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStorage.swift; sourceTree = "<group>"; };
+		A8951C03C1E9A217EC768F1B /* AtelierView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierView.swift; sourceTree = "<group>"; };
+		B6E720E4752489072DC4A82C /* OrbitAtelierLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitAtelierLayoutTests.swift; sourceTree = "<group>"; };
+		B94694381E533A3A0AC05FA3 /* OrbitAtelierUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitAtelierUITests.swift; sourceTree = "<group>"; };
+		CD6751A2819A1375DB95B432 /* AtelierBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtelierBoard.swift; sourceTree = "<group>"; };
+		FB05BF9CFF0D5C80A0A5137D /* OrbitCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitCore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		59B75CD2D7CF0EF80ADCAF73 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				B6E720E4752489072DC4A82C /* OrbitAtelierLayoutTests.swift */,
+				7634CCBB8B6FF52E9C5DB813 /* OrbitAtelierRewardedUITests.swift */,
+				B94694381E533A3A0AC05FA3 /* OrbitAtelierUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		607BE615D7D3D87DC15803F5 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				FB05BF9CFF0D5C80A0A5137D /* OrbitCore.swift */,
+				307EBA5480CCC08D7785C8C5 /* RewardedCosmetics.swift */,
+				A3CB6A6E40067CFEB4AAD9CE /* SessionStorage.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		9590A831704ABDEA34D04EC5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CD6751A2819A1375DB95B432 /* AtelierBoard.swift */,
+				55CC411B13F27804819C3FDD /* AtelierModel.swift */,
+				7088D79AA6A864497CEE2060 /* AtelierRewardedCosmetics.swift */,
+				041780331CD01971417B7AD6 /* AtelierSheets.swift */,
+				A8951C03C1E9A217EC768F1B /* AtelierView.swift */,
+				1C579238000D74218B2A0333 /* OrbitAtelierApp.swift */,
+				68E9AE987CBCEA628A9E3F40 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		BF6AD386801B5E223C5C1962 /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				838929E0169EBB8EC5E23768 /* AtelierModelTests.swift */,
+				671F08D30109652A7F5DD2EA /* AtelierRewardedCosmeticsTests.swift */,
+				5622601F83BCCD6AB51D3D00 /* AtelierRewardedGameplayTests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		C289EE798660724B38BAD8D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9A0EF91CC87661BE9ADDFC81 /* OrbitAtelier.app */,
+				094AD0E24AF7D0E145D1C627 /* OrbitAtelierTests.xctest */,
+				A079859454B105B59BD0F76C /* OrbitAtelierUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE9ABAC4AD4A9D1EFE794466 = {
+			isa = PBXGroup;
+			children = (
+				5204E65A6CB8FE9D5FD3EAF6 /* Assets.xcassets */,
+				BF6AD386801B5E223C5C1962 /* AppTests */,
+				607BE615D7D3D87DC15803F5 /* Core */,
+				9590A831704ABDEA34D04EC5 /* Sources */,
+				59B75CD2D7CF0EF80ADCAF73 /* UITests */,
+				C289EE798660724B38BAD8D5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		05E9E53694AAB95AB3E43D97 /* OrbitAtelier */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 390BFB0F39F0A7B9790D38A3 /* Build configuration list for PBXNativeTarget "OrbitAtelier" */;
+			buildPhases = (
+				983A4F08A3C591E63FC6C34B /* Sources */,
+				D8F7E34216256F48541D6C9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OrbitAtelier;
+			packageProductDependencies = (
+			);
+			productName = OrbitAtelier;
+			productReference = 9A0EF91CC87661BE9ADDFC81 /* OrbitAtelier.app */;
+			productType = "com.apple.product-type.application";
+		};
+		452AAEB26F50D7445A1996FE /* OrbitAtelierTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BEA01D3EC5AA728A0FD7A951 /* Build configuration list for PBXNativeTarget "OrbitAtelierTests" */;
+			buildPhases = (
+				C576553FEE6CBAEDDBC80FF5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CDDDF89F057A130A71CC61D4 /* PBXTargetDependency */,
+			);
+			name = OrbitAtelierTests;
+			packageProductDependencies = (
+			);
+			productName = OrbitAtelierTests;
+			productReference = 094AD0E24AF7D0E145D1C627 /* OrbitAtelierTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9B93781826127486E8974955 /* OrbitAtelierUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C97EBBFDE0311FDE1DC26D8 /* Build configuration list for PBXNativeTarget "OrbitAtelierUITests" */;
+			buildPhases = (
+				E5F00212670CA83A8C1BB50B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9DC4A60EB99B5C49A81D8611 /* PBXTargetDependency */,
+			);
+			name = OrbitAtelierUITests;
+			packageProductDependencies = (
+			);
+			productName = OrbitAtelierUITests;
+			productReference = A079859454B105B59BD0F76C /* OrbitAtelierUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CE1822621E3DBE64B4C8EB5D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					05E9E53694AAB95AB3E43D97 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					452AAEB26F50D7445A1996FE = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					9B93781826127486E8974955 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+						TestTargetID = 05E9E53694AAB95AB3E43D97;
+					};
+				};
+			};
+			buildConfigurationList = 1424FBD9BDE8CB2B3FECD1C6 /* Build configuration list for PBXProject "OrbitAtelier" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FE9ABAC4AD4A9D1EFE794466;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C289EE798660724B38BAD8D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				05E9E53694AAB95AB3E43D97 /* OrbitAtelier */,
+				452AAEB26F50D7445A1996FE /* OrbitAtelierTests */,
+				9B93781826127486E8974955 /* OrbitAtelierUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D8F7E34216256F48541D6C9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6C0150E7429F2757A4652F4 /* Assets.xcassets in Resources */,
+				31B88D3FA8F338E4D6C8DB11 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		983A4F08A3C591E63FC6C34B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A26BCEE35BC2DFE5CA6D49B7 /* AtelierBoard.swift in Sources */,
+				9DD5B9D6BFE5296689F95208 /* AtelierModel.swift in Sources */,
+				38890C817A24F70D57905BC5 /* AtelierRewardedCosmetics.swift in Sources */,
+				4C9FD8D26205D684F39E959C /* AtelierSheets.swift in Sources */,
+				5A27163B6A3B4029539CDCCE /* AtelierView.swift in Sources */,
+				7A92BF3ED3BB33172551CA7B /* OrbitAtelierApp.swift in Sources */,
+				79C2FA5C6A2380F8530A8CC8 /* OrbitCore.swift in Sources */,
+				7E35CCFB03359AE60ED51B9C /* RewardedCosmetics.swift in Sources */,
+				09868D6F300AE82AE1935E59 /* SessionStorage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C576553FEE6CBAEDDBC80FF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7EE0221DA1C6EF5D9421C75 /* AtelierModelTests.swift in Sources */,
+				BF7E780948419B887AD99B13 /* AtelierRewardedCosmeticsTests.swift in Sources */,
+				0A4FD6443EF8DFCD8E0DAA9A /* AtelierRewardedGameplayTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5F00212670CA83A8C1BB50B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45AB29D8C7FFD3E2A686F6F5 /* OrbitAtelierLayoutTests.swift in Sources */,
+				1B0C8C784DB5C6A5203FEC59 /* OrbitAtelierRewardedUITests.swift in Sources */,
+				BCC63ACACD0001D590C1015F /* OrbitAtelierUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9DC4A60EB99B5C49A81D8611 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 05E9E53694AAB95AB3E43D97 /* OrbitAtelier */;
+			targetProxy = BE53ACE0B41075A658C107D8 /* PBXContainerItemProxy */;
+		};
+		CDDDF89F057A130A71CC61D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 05E9E53694AAB95AB3E43D97 /* OrbitAtelier */;
+			targetProxy = 2ED92BF812386F4EF5E533AC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		041947394E48D6CFCBCAF150 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		21FE27A233B1D8856DA54C61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.orbitatelier.dev.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrbitAtelier.app/OrbitAtelier";
+			};
+			name = Release;
+		};
+		3695383B0EBF600ED8A0CA1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Orbit Atelier";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.orbitatelier.dev;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		47461CE9F512CC6BE95681B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.orbitatelier.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = OrbitAtelier;
+			};
+			name = Release;
+		};
+		9141E555DDB081F2C5726536 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.orbitatelier.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = OrbitAtelier;
+			};
+			name = Debug;
+		};
+		A937C699724D1B2A4615D17C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BF7A3C83E6AB87857234860A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.orbitatelier.dev.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrbitAtelier.app/OrbitAtelier";
+			};
+			name = Debug;
+		};
+		FF30D8937025457F6E533AE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Orbit Atelier";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.orbitatelier.dev;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1424FBD9BDE8CB2B3FECD1C6 /* Build configuration list for PBXProject "OrbitAtelier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A937C699724D1B2A4615D17C /* Debug */,
+				041947394E48D6CFCBCAF150 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1C97EBBFDE0311FDE1DC26D8 /* Build configuration list for PBXNativeTarget "OrbitAtelierUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9141E555DDB081F2C5726536 /* Debug */,
+				47461CE9F512CC6BE95681B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		390BFB0F39F0A7B9790D38A3 /* Build configuration list for PBXNativeTarget "OrbitAtelier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF30D8937025457F6E533AE8 /* Debug */,
+				3695383B0EBF600ED8A0CA1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BEA01D3EC5AA728A0FD7A951 /* Build configuration list for PBXNativeTarget "OrbitAtelierTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF7A3C83E6AB87857234860A /* Debug */,
+				21FE27A233B1D8856DA54C61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CE1822621E3DBE64B4C8EB5D /* Project object */;
+}

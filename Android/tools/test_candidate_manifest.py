@@ -90,7 +90,7 @@ class CandidateManifestTests(unittest.TestCase):
 
     def test_permissions_are_rejected_before_packaging(self):
         for tag in ("uses-permission", "uses-permission-sdk-23"):
-            source = self.altered(lambda root: ET.SubElement(root, tag, {ANDROID + "name": "android.permission.INTERNET"}))
+            source = self.altered(lambda root, tag=tag: ET.SubElement(root, tag, {ANDROID + "name": "android.permission.INTERNET"}))
             with self.subTest(tag=tag), self.assertRaises(CandidateError): self.candidate(source=source)
 
     def test_shared_uid_and_unreviewed_provider_are_rejected(self):

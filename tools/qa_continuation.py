@@ -6,7 +6,6 @@ import json
 import os
 import signal
 from pathlib import Path
-import subprocess
 import sys
 import time
 from qa_process import now, release_owned_lock, run_owned_command, write_json

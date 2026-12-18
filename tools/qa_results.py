@@ -29,7 +29,7 @@ def validate_xcresult_summary(summary, expected):
     counts = {key: summary.get(key) for key in keys}
     if any(type(value) is not int or value < 0 for value in counts.values()):
         raise ResultError("Test summary is missing explicit nonnegative test counts")
-    required = dict(zip(keys, (expected, expected, 0, 0)))
+    required = dict(totalTestCount=expected, passedTests=expected, failedTests=0, skippedTests=0)
     if counts != required:
         raise ResultError("Selected tests did not all pass without skips: " + str(counts)
                           + "; expected " + str(required))

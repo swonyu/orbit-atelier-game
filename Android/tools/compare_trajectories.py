@@ -89,7 +89,8 @@ def compare(swift_rows, java_rows, tolerance):
     maxima = {field: 0.0 for field in FLOATS}
     if len(swift_rows) != len(java_rows):
         failures.append({"field": "row_count", "swift": len(swift_rows), "java": len(java_rows)})
-    for index, (swift, java) in enumerate(zip(swift_rows, java_rows)):
+    for index in range(min(len(swift_rows), len(java_rows))):
+        swift, java = swift_rows[index], java_rows[index]
         for key in INTEGERS + ("status",):
             if swift[key] != java[key]:
                 if len(failures) < 30:

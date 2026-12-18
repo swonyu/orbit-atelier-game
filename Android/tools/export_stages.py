@@ -29,7 +29,7 @@ def export():
         arrays = list(re.finditer(r"\[[^\]]*\]", entry))
         if len(arrays) != 2:
             raise ValueError("Expected exactly wells and sparks arrays")
-        for match, kind in reversed(list(zip(arrays, ("GravityWell", "Vec")))):
+        for match, kind in ((arrays[1], "Vec"), (arrays[0], "GravityWell")):
             entry = entry[:match.start()] + "new " + kind + "[]{" + match.group()[1:-1] + "}" + entry[match.end():]
         lines.append("        " + entry.strip().rstrip(",") + ",")
     header = """package com.salehalayed.orbitatelier;

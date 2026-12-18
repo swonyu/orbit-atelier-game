@@ -209,10 +209,10 @@ try:
             save()
             try:
                 code = active.wait(timeout=phase_timeout)
-            except subprocess.TimeoutExpired:
+            except subprocess.TimeoutExpired as exc:
                 active_phase["status"] = "timed_out"
                 active_phase["finished"] = now()
-                raise RuntimeError(mode + " phase exceeded its bounded timeout")
+                raise RuntimeError(mode + " phase exceeded its bounded timeout") from exc
         active_phase["exit_code"] = code
         child = phase_report(active_phase)
         active_phase["scope"] = child.get("scope")
